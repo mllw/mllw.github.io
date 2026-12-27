@@ -39,7 +39,7 @@ h3{font-size:18px;line-height:1.5;margin-bottom:7px}
 small,.title a,footer{font-size:13px;color:#666e66}
 small{font-weight:400;margin-left:5px}
 p{color:#63695f;font-size:14px;line-height:1.8}
-.projects{grid-template-columns:repeat(3,1fr)}
+.projects{grid-template-columns:repeat(2,1fr)}
 footer.wrap{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 32px}
 @media(max-width:1080px){.scene{right:-7%;height:auto;width:70%}.copy{width:50%;padding-left:5%}.tools{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){
